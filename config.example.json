@@ -1,0 +1,25 @@
+{
+  "_comment": [
+    "复制为同目录的 config.json 后按需修改；缺省键回落到 __init__.py 的 DEFAULTS。",
+    "chat_ids：专属深谈窗口的 chat_id 列表，形如 oc_<32位十六进制>；留空 = 插件不启用（安全默认）。",
+    "skill_dir：五层档案的输出目录。null = 按插件位置反推 <profile>/skills/<skill_name>/references；",
+    "          也可填绝对路径（如 /abs/path/to/persona-archive）或相对本插件目录的路径。"
+  ],
+  "enabled": true,
+  "chat_ids": [],
+  "skill_name": "persona-engine",
+  "skill_dir": null,
+  "work_ttl_hours": 12,
+  "max_messages_per_settle": 120,
+  "idle_settle_minutes": 20,
+  "idle_tick_seconds": 60,
+  "self_any_chat": false,
+  "use_digest": true,
+  "cross_window_evidence": true,
+  "evidence_days": 7,
+  "auto_interval_minutes": 60,
+  "auto_min_idle_minutes": 20,
+  "auto_max_days_back": 7,
+  "auto_sessions_per_chat": 3,
+  "archive_enabled": true
+}

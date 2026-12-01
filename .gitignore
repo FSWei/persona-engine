@@ -1,0 +1,17 @@
+# 运行实例产物：绝不入库（机制全开、实例零开）
+state/
+logs/
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

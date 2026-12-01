@@ -1,0 +1,11 @@
+name: persona-engine
+version: 0.1.0
+description: >-
+  Persona analysis engine — bound to one dedicated chat, reads every session,
+  distils deep conversations into a five-layer persona model (facts/themes/diary/
+  hypotheses/growth) written as append-only skill files. Degrades to no-op when
+  mis/session-digest absent; never raises into the host.
+author: Chipspark
+hooks:
+  - pre_llm_call
+
